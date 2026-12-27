@@ -1,0 +1,11 @@
+{
+  "_id": "676f20a1c2d3e4f5a6b71301",
+  "memberId": "676f20a1c2d3e4f5a6b71001",
+  "trainerId": "676f20a1c2d3e4f5a6b71101",
+  "planId": "676f20a1c2d3e4f5a6b71201",
+  "performedAt": "2026-12-27T07:30:00Z",
+  "durationMin": 65,
+  "exercises": [
+    { "name": "Barbell Bench Press", "sets": 4, "reps": 8, "weightKg": 50 }
+  ]
+}
