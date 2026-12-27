@@ -1,0 +1,10 @@
+{
+  "_id": "676f20a1c2d3e4f5a6b71201",
+  "trainerId": "676f20a1c2d3e4f5a6b71101",
+  "title": "Upper/Lower 4-Day",
+  "goal": "hypertrophy",
+  "durationWeeks": 8,
+  "days": [
+    { "dayIndex": 1, "focus": "Upper Push", "targetExercises": 6 }
+  ]
+}
