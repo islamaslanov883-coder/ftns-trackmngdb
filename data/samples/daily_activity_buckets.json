@@ -1,0 +1,11 @@
+{
+  "_id": "676f20a1c2d3e4f5a6b71401",
+  "memberId": "676f20a1c2d3e4f5a6b71001",
+  "bucketDate": "2026-12-27",
+  "sampleCount": 2,
+  "totals": { "steps": 6420, "activeKcal": 640 },
+  "samples": [
+    { "at": "2026-12-27T07:35:00Z", "hrBpm": 148, "stepsDelta": 120 },
+    { "at": "2026-12-27T07:40:00Z", "hrBpm": 154, "stepsDelta": 95 }
+  ]
+}
